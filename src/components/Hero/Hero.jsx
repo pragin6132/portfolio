@@ -10,10 +10,10 @@ import { Typewriter } from "react-simple-typewriter";
 
 export default function Hero() {
   const stats = [
-    { value: "3+", label: "Projects", sectionId: "projects" },
+    { value: "2+", label: "Projects", sectionId: "projects" },
     { value: "15+", label: "Technologies", sectionId: "skills" },
     { value: "4+", label: "Certifications", sectionId: "certifications" },
-    { value: "1", label: "Internship", sectionId: "experience" },
+    { value: "3", label: "Internship", sectionId: "experience" },
   ];
 
   const handleScrollToSection = (sectionId) => {
@@ -59,21 +59,9 @@ export default function Hero() {
 
           <div className="h-10 mb-6">
             <p className="text-lg sm:text-lg sm:text-xl md:text-3xl font-bold text-white">
-              <Typewriter
-                words={[
-                  "AI Engineer",
-                  "Full Stack Developer",
-                  "Generative AI Enthusiast",
-                  "LLM & RAG Developer",
-                ]}
-                loop={0}
-                cursor
-                cursorStyle="|"
-                cursorColor="#2563EB"
-                typeSpeed={80}
-                deleteSpeed={50}
-                delaySpeed={1800}
-              />
+              <p className="text-lg sm:text-lg sm:text-xl md:text-3xl font-bold text-white">
+  AI/ML Engineer | Generative AI | LLM & RAG Developer
+</p>
             </p>
           </div>
 

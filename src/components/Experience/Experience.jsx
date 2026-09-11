@@ -22,7 +22,9 @@ export default function Experience() {
     subtitle: item.company,
     duration: item.duration,
     description: item.description,
-    points: item.points
+    points: item.points,
+    liveUrl: item.liveUrl,
+    githubUrl: item.githubUrl
   }));
 
   return (
@@ -35,7 +37,7 @@ export default function Experience() {
         <div className="section-header-underline mt-3" />
       </div>
 
-      <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+      <div className="max-w-6xl mx-auto flex flex-col gap-12 items-start">
         {/* Education Timeline */}
         <div className="flex flex-col gap-8 w-full">
           <h3 className="font-display font-extrabold text-xl md:text-2xl text-white pl-4 border-l-4 border-secondary select-none">

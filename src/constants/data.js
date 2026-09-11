@@ -119,16 +119,48 @@ export const SKILLS = [
 export const EXPERIENCE = [
   {
     id: 1,
-    role: "Full Stack Developer Intern",
+    role: "AI Research Intern",
+    company: "Career Solutions",
+    duration: "Aug 2026 – Sep 2026 | Chennai",
+    description: "Developed an Agentic AI Research Assistant using LangGraph and FastAPI for automated web research. Integrated Tavily for live web search, LLM synthesis, and Pydantic validation. Implemented automated quality checks and fallback handling for reliable research report generation.",
+    points: [
+      "Built Agentic AI system with LangGraph for autonomous research workflows",
+      "Integrated Tavily API for real-time web search and data extraction",
+      "Implemented Pydantic validation for structured output and quality assurance",
+      "Developed fallback mechanisms for robust error handling and reliability"
+    ],
+    liveUrl: "https://ai-research-assistant-one-red.vercel.app",
+    githubUrl: "https://github.com/pragin6132/ai-research-assistant"
+  },
+  {
+    id: 2,
+    role: "AI & ML Intern",
+    company: "AEX Xenora Technologies",
+    duration: "Jul 2026 – Aug 2026 | Coimbatore",
+    description: "Developed DermaScan AI, an AI-powered skin analysis application using TensorFlow CNN, FastAPI, React.js, Node.js, and MongoDB Atlas. Implemented image preprocessing, skin disease classification, JWT authentication, and scan history management.",
+    points: [
+      "Built CNN model with TensorFlow for skin disease classification",
+      "Developed FastAPI backend with JWT authentication and secure endpoints",
+      "Created React.js frontend with real-time image analysis dashboard",
+      "Implemented MongoDB Atlas for scan history and user data management"
+    ],
+    liveUrl: "https://dermascan-ai-roan.vercel.app",
+    githubUrl: "https://github.com/pragin6132/dermascan-ai"
+  },
+  {
+    id: 3,
+    role: "Full Stack Development Intern",
     company: "CodeAlpha",
-    duration: "2024 (Internship)",
+    duration: "Jun 2025 – Jul 2025 | Remote",
     description: "Designed and developed fully responsive, interactive web applications. Handled client-side rendering with React and integration with server architectures, enhancing API response velocities and managing data layers with custom dashboard architectures.",
     points: [
       "Architected clean React component layouts to optimize client-side load states.",
       "Integrated Flask and Node.js REST endpoints with real-time UI states.",
       "Managed databases and optimized schema structures for structured workflows.",
       "Implemented responsive designs using modern styling methodologies like Tailwind CSS."
-    ]
+    ],
+    liveUrl: "https://ecommerce-fullstack-iota-eight.vercel.app",
+    githubUrl: "https://github.com/pragin6132/ecommerce-fullstack"
   }
 ];
 
@@ -156,17 +188,6 @@ export const EDUCATION = [
 export const PROJECTS = [
   {
     id: 1,
-    title: "Dermascan AI",
-    description:
-      "AI-powered skin disease prediction platform using deep learning with a modern dashboard and real-time image analysis.",
-    tech: ["React", "Node.js", "Express", "MongoDB", "TensorFlow"],
-    githubUrl: "https://github.com/pragin6132/dermascan-ai",
-    liveUrl: "https://dermascan-ai-roan.vercel.app",
-    image: "/projects/dermascan.png",
-    glowColor: "rgba(145,94,255,0.4)"
-  },
-  {
-    id: 2,
     title: "SignConnect AI",
     description:
       "Speech and text to sign language translation platform using NLP and animated sign language output.",
@@ -177,7 +198,7 @@ export const PROJECTS = [
     glowColor: "rgba(0,229,255,0.4)"
   },
   {
-    id: 3,
+    id: 2,
     title: "Multi PDF RAG Chatbot",
     description:
       "Conversational chatbot capable of answering questions from multiple uploaded PDF documents using LangChain, FAISS and Gemini.",
@@ -188,7 +209,7 @@ export const PROJECTS = [
     glowColor: "rgba(124,58,237,0.4)"
   },
   {
-    id: 4,
+    id: 3,
     title: "Expense Tracker (Android App)",
     description:
   "Android expense tracking application with category-wise expense management and analytics dashboard.",

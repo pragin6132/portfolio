@@ -80,6 +80,31 @@ export default function Timeline({ items }) {
                 ))}
               </ul>
             )}
+
+            {(item.liveUrl || item.githubUrl) && (
+              <div className="flex flex-wrap gap-3 mt-4">
+                {item.liveUrl && (
+                  <a
+                    href={item.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-4 py-2 bg-primary/10 border border-primary/30 text-primary text-sm font-semibold rounded-lg hover:bg-primary/20 hover:border-primary/50 transition-all duration-300 flex items-center gap-2"
+                  >
+                    <span>Live Demo</span>
+                  </a>
+                )}
+                {item.githubUrl && (
+                  <a
+                    href={item.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-4 py-2 bg-secondary/10 border border-secondary/30 text-secondary text-sm font-semibold rounded-lg hover:bg-secondary/20 hover:border-secondary/50 transition-all duration-300 flex items-center gap-2"
+                  >
+                    <span>GitHub</span>
+                  </a>
+                )}
+              </div>
+            )}
           </div>
         </motion.div>
       ))}
