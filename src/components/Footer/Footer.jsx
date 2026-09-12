@@ -23,7 +23,7 @@ export default function Footer() {
   </a>
 
   <p className="text-sm text-white/60">
-    AI Engineer • Full Stack Developer
+    AI/ML Engineer | Generative AI | LLM & RAG Developer
   </p>
 </div>
 
