@@ -1,6 +1,6 @@
 # Pragin Barath | Developer Portfolio
 
-Personal portfolio website showcasing my work, technical skills, experience, certifications, and contact information across Full Stack Development and AI.
+Personal portfolio website showcasing my projects, technical skills, experience, certifications, and contact information across Full Stack Development and AI.
 
 ## 🌐 Live Portfolio
 
